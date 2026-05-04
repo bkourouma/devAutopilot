@@ -1,0 +1,19 @@
+﻿{
+  "prdPaths": ["docs"],
+  "specPaths": ["specs"],
+  "constitutionPath": ".specify/memory/constitution.md",
+  "usesSpeckit": "auto",
+  "defaultMode": "full-autopilot",
+  "autonomyLevel": "autonomous-with-commits",
+  "commitMode": "validated-slices",
+  "allowDeployment": false,
+  "prdComplianceRequired": true,
+  "validationCommands": {
+    "typecheck": "npm run typecheck",
+    "lint": "npm run lint",
+    "test": "npm test",
+    "e2e": "npm run test:web",
+    "localHealth": "npm run local:health",
+    "localE2E": "npm run test:web:local"
+  }
+}

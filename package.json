@@ -1,0 +1,37 @@
+{
+  "name": "devautopilot",
+  "version": "0.1.0",
+  "description": "Bootstrap AGENTS.md, Codex subagents, PRD compliance, and autonomous delivery prompts for software projects.",
+  "type": "module",
+  "bin": {
+    "devautopilot": "./bin/devautopilot.js"
+  },
+  "scripts": {
+    "start": "node ./bin/devautopilot.js",
+    "doctor": "node ./bin/devautopilot.js doctor",
+    "test": "node --test"
+  },
+  "keywords": [
+    "codex",
+    "agents",
+    "AGENTS.md",
+    "subagents",
+    "prd",
+    "speckit",
+    "automation",
+    "developer-tools"
+  ],
+  "author": "Alliance Computer Consultants",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bkourouma/devAutopilot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bkourouma/devAutopilot/issues"
+  },
+  "homepage": "https://github.com/bkourouma/devAutopilot#readme",
+  "engines": {
+    "node": ">=18.18"
+  }
+}
