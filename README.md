@@ -58,3 +58,14 @@ If .specify/ and specs/ exist, devAutopilot instructs the supervisor to compare 
 - prd_compliance is required before final reports and commits.
 - Destructive database migrations require explicit approval.
 - Remote/server modification requires explicit approval.
+
+## Install from GitHub
+
+Until the package is published to npm, users can run it directly from GitHub:
+
+    npx github:bkourouma/devAutopilot init
+
+Or install it as a dev dependency:
+
+    npm install -D github:bkourouma/devAutopilot
+    npx devautopilot init
